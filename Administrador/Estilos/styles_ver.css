@@ -1,0 +1,36 @@
+.detalle-container {
+            width: 400px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            background-color: #f9f9f9;
+        }
+        .detalle-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .detalle-container table {
+            width: 100%;
+        }
+        .detalle-container td {
+            padding: 8px;
+        }
+        .detalle-container .label {
+            font-weight: bold;
+            width: 40%;
+        }
+        .detalle-container .boton-regresar {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+            background-color: #007bff;
+            color: white;
+            margin: .9em 0 0 -.6em;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        .detalle-container .boton-regresar:hover {
+            background-color: #0056b3;
+        }
